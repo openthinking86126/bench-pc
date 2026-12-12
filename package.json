@@ -1,0 +1,6 @@
+{
+  "name": "bench-pc-guide-tests",
+  "private": true,
+  "scripts": { "test": "node src/test-index.cjs" },
+  "devDependencies": { "playwright": "1.66.0" }
+}
